@@ -48,11 +48,14 @@ foreach ($program in $Name) {
         100 * ((Get-Cycles $program) - $before) / $perSecond / $clock.Elapsed.TotalSeconds
     }
     $mean = ($shares | Measure-Object -Average).Average
-    $memory = (Get-Process -Name $program -ErrorAction SilentlyContinue | Measure-Object PrivateMemorySize64 -Sum).Sum
+    # In use, as Task Manager shows it, and promised: what Windows keeps ready for the program, used or not.
+    $all = Get-Process -Name $program -ErrorAction SilentlyContinue
+    $used = (Get-CimInstance Win32_PerfRawData_PerfProc_Process | Where-Object IDProcess -In $all.Id | Measure-Object WorkingSetPrivate -Sum).Sum
+    $promised = ($all | Measure-Object PrivateMemorySize64 -Sum).Sum / 1MB
     [pscustomobject] @{
         Program         = $program
         '% of one core' = '{0:0.000} ({1:0.000} to {2:0.000})' -f $mean, ($shares | Measure-Object -Minimum).Minimum, ($shares | Measure-Object -Maximum).Maximum
         'Task Manager'  = '{0:0.000} %' -f ($mean / $threads)
-        'Memory (MB)'   = '{0:0.0}' -f ($memory / 1MB)
+        'Memory (MB)'   = '{0} (promised {1:0.0})' -f $(if ($used) { '{0:0.0}' -f ($used / 1MB) } else { 'unknown' }), $promised
     }
 }
