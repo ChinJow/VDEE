@@ -136,16 +136,21 @@ Windows will probably warn you, because the file isn't signed. Compare its SHA-2
 
 All of them begin with <kbd>Ctrl</kbd> + <kbd>Alt</kbd>, and all of them can be changed.
 
-| Key | Does | | Key | Does |
-|:-:|---|---|:-:|---|
-| <kbd>Z</kbd> | Open the menu | | <kbd>P</kbd> | Pause, go on |
-| <kbd>X</kbd> | Start a recording, save it | | <kbd>B</kbd> | Set a marker |
-| <kbd>S</kbd> | Save the replay | | <kbd>W</kbd> | Draw on the screen |
-| <kbd>D</kbd> | Replay on, off | | <kbd>A</kbd> | Zoom in on the mouse |
-| <kbd>V</kbd> | Microphone on, off | | <kbd>N</kbd> | Next scene |
-| | | | <kbd>C</kbd> | Count one more |
+| Key | Does |
+|:-:|---|
+| <kbd>Z</kbd> | Open the menu |
+| <kbd>X</kbd> | Start a recording, and save it |
+| <kbd>S</kbd> | Save the replay |
+| <kbd>D</kbd> | Replay on, off |
+| <kbd>V</kbd> | Microphone on, off |
+| <kbd>P</kbd> | Pause, go on |
+| <kbd>B</kbd> | Set a marker |
+| <kbd>W</kbd> | Draw on the screen |
+| <kbd>A</kbd> | Zoom in on the mouse |
+| <kbd>N</kbd> | Next scene |
+| <kbd>C</kbd> | Count one more |
 
-The right half belongs to VDEE only while you record, and only if there is something for it to do. The rest of the time other programs can have those keys.
+The last six belong to VDEE only while you record, and only if there is something for them to do. The rest of the time other programs can have those keys.
 
 ## Why Rust
 
@@ -174,13 +179,18 @@ test settings::tests::the_secret_stays_hidden ... ok
 
 ```mermaid
 flowchart LR
-    screen["Screen or program"] -->|"stays on the graphics card"| stage["One shader:<br/>size, zoom, cat, keys, blur"]
-    stage --> encoder["The card's encoder<br/>H.264 or H.265"]
+    subgraph card["On the graphics card"]
+        direction LR
+        screen["Screen or<br/>program"] --> stage["One shader:<br/>size, zoom, cat,<br/>keys, blur"] --> encoder["The card's<br/>own encoder"]
+    end
+    sound["Computer sound<br/>and microphone"]
     encoder --> ring[("Replay")]
     encoder --> mp4["MP4 file"]
-    sound["Computer sound<br/>and microphone"] --> ring
+    sound --> ring
     sound --> mp4
     ring -->|"Ctrl + Alt + S"| mp4
+    mp4 ~~~ room[" "]
+    style room fill:none,stroke:none
 ```
 
 Four ideas do most of the work:
