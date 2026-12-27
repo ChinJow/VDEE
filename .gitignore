@@ -1,0 +1,10 @@
+/target
+
+# Takes the account name out of the program, only useful on my PC.
+/.cargo/local.toml
+
+# Notes and indexes of tools.
+/.omc
+/.ignore
+/graft
+/graft/

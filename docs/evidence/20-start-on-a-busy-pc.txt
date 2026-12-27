@@ -1,0 +1,31 @@
+$ python t_busystart.py 2 2 vdtest
+   plain first recording: ms to its first picture | vdtest: 340
+   plain first recording: ms from its end to "saved" | vdtest: 208
+   plain next recording: ms to its first picture | vdtest: 197
+   plain next recording: ms from its end to "saved" | vdtest: 163
+   scene first recording: ms to its first picture | vdtest: 302
+   scene first recording: ms from its end to "saved" | vdtest: 233
+   scene next recording: ms to its first picture | vdtest: 196
+   scene next recording: ms from its end to "saved" | vdtest: 98
+   Studio page: ms to the first picture of the preview | vdtest: 229
+   plain first recording: ms to its first picture | vdtest: 368
+   plain first recording: ms from its end to "saved" | vdtest: 148
+   plain next recording: ms to its first picture | vdtest: 263
+   plain next recording: ms from its end to "saved" | vdtest: 120
+   scene first recording: ms to its first picture | vdtest: 316
+   scene first recording: ms from its end to "saved" | vdtest: 102
+   scene next recording: ms to its first picture | vdtest: 197
+   scene next recording: ms from its end to "saved" | vdtest: 140
+   Studio page: ms to the first picture of the preview | vdtest: 228
+at most 50 s
+Studio page: ms to the first picture of the preview        vdtest       2 of 2: middle    229, longest    229
+plain first recording: ms from its end to "saved"          vdtest       2 of 2: middle    208, longest    208
+plain first recording: ms to its first picture             vdtest       2 of 2: middle    368, longest    368
+plain next recording: ms from its end to "saved"           vdtest       2 of 2: middle    163, longest    163
+plain next recording: ms to its first picture              vdtest       2 of 2: middle    263, longest    263
+scene first recording: ms from its end to "saved"          vdtest       2 of 2: middle    233, longest    233
+scene first recording: ms to its first picture             vdtest       2 of 2: middle    316, longest    316
+scene next recording: ms from its end to "saved"           vdtest       2 of 2: middle    140, longest    140
+scene next recording: ms to its first picture              vdtest       2 of 2: middle    197, longest    197
+PASS
+exit code 0

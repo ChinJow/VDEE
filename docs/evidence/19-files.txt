@@ -1,0 +1,11 @@
+$ python t_files.py
+1360 860  visible
+Notepad: (['Erste Szene ä ไทย', 'Zwei'], ['[Cat]', '[Text]']) []
+damaged: (['A'], ['[Cat]', '[Text]']) ['mark = Glow', 'mark_colour = #FFD84A', 'mark_size = 100', 'zoom_by = 200', 'x = 0.5000', 'size = 0.3000', 'x = 0.5000', 'size = 5.0000'] []
+locked: it knows ['Scene 1'] ['message: Some of your scenes could not be read | Please check them in Settings, under Studio']
+   changed while still locked: (['Scene 1'], []) ['message: Some of your scenes could not be read | Please check them in Settings, under Studio']
+   file untouched while locked: True
+   after it was let go: (['Erste Szene ä ไทย', 'Zwei'], ['[Cat]', '[Text]']) old one kept: False
+a picture of 65000 x 65000: ['message: Recording saved | 0:02  ·  16 KB']
+   still running with 153 MB
+exit code 0

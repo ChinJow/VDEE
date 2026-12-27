@@ -1,0 +1,4 @@
+$ python t_num.py num
+60/s: colour of the number on the screen (the window is 202020), pictures, those that show it: [('231b19', 29, []), ('231b19', 35, []), ('231b19', 35, []), ('231b19', 34, [])] PASS
+30/s: colour of the number on the screen (the window is 202020), pictures, those that show it: [('231b19', 17, []), ('231b19', 15, []), ('231b19', 18, []), ('231b19', 18, [])] PASS
+exit code 0

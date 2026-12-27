@@ -1,0 +1,3 @@
+$ python t_first.py 3 vdtest.exe
+vdtest.exe       first picture 208 ms (middle), 167..298; n = 9 PASS
+exit code 0

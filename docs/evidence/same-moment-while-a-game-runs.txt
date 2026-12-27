@@ -1,0 +1,32 @@
+# Both programs film the same window at the same moment while a game runs on the PC.
+# Moments at which only one of them has a hole would show an empty [] for the other one.
+$ python t_pair.py 40 vdtest:new vdtest-old:old
+lib2 39.7 s, 2353 pictures
+lib5 41.3 s, 2423 pictures
+time:  vdtest:new / vdtest-old:old ms, where a hole is longer than 34 ms or only in one of them
+   3.17: [33, 33] / [33, 33]
+   5.2: [] / [32]
+   9.35: [33] / [33, 33]
+   10.9: [33, 33] / [33, 33]
+   11.43: [33, 33, 32, 33] / [33, 32, 33]
+   12.05: [33, 33] / [33]
+   12.5: [33, 33] / [33]
+   16.88: [33, 33, 33] / [33, 33]
+   17.48: [33, 33, 33] / [33, 33, 33]
+   17.95: [33, 33, 33] / [33, 33]
+   20.48: [33, 33] / [33, 33, 33]
+   22.32: [33] / [33, 33, 33]
+   23.13: [50] / [33, 33, 50, 33]
+   23.6: [50, 33] / [33]
+   24.33: [] / [33, 300]
+   25.48: [33, 33] / [33, 33]
+   28.18: [33] / [33, 33]
+   28.6: [33, 33] / [33]
+   30.5: [33, 33] / [33, 33]
+   33.18: [33] / [33, 33]
+   33.63: [33, 33] / [33]
+   38.18: [33] / [33, 33]
+   38.63: [33, 33] / [33]
+   40.5: [] / [33, 33]
+vdtest:new: 47 holes, 1567 ms; longer than 40 ms: 1, 50 ms
+vdtest-old:old: 57 holes, 2162 ms; longer than 40 ms: 2, 350 ms

@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.png binary
+*.webp binary
+*.ico binary
+
+# Raw results of tests, not a part of the program.
+docs/evidence/** linguist-documentation

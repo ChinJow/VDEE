@@ -1,0 +1,7 @@
+$ python t_stall.py 0 ../out-lab4s/debug/vdlab4.exe height=2160 fps=120 height=2160 fps=240
+height=2160 fps=120  windows: 533 pictures, 114 a second, 60 of them new; longest standstill   25 ms (from 2.75), fluid again   25 ms after it began; new pictures in the second after it 61; odd steps 31: [(0.08, 16.7), (0.41, 16.7), (0.47, 16.7), (0.98, 16.7), (1.1, 16.7), (1.28, 16.7)] PASS
+height=2160 fps=120  direct : 517 pictures, 109 a second, 56 of them new; longest standstill   50 ms (from 1.58), fluid again   50 ms after it began; new pictures in the second after it 58; odd steps 39: [(0.23, 16.7), (0.3, 16.7), (0.32, 33.3), (0.35, 16.7), (0.37, 16.7), (0.38, 25.0)] PASS
+height=2160 fps=240  windows: 518 pictures, 111 a second, 60 of them new; longest standstill   21 ms (from 2.27), fluid again   21 ms after it began; new pictures in the second after it 61; odd steps 517: [(0.0, 8.3), (0.01, 8.3), (0.02, 8.3), (0.02, 8.3), (0.03, 8.3), (0.04, 8.3)] PASS
+height=2160 fps=240  direct : 530 pictures, 111 a second, 54 of them new; longest standstill  133 ms (from 0.22), fluid again  433 ms after it began; new pictures in the second after it 50; odd steps 184: [(0.18, 16.7), (0.2, 16.7), (0.22, 83.3), (0.35, 16.7), (0.37, 16.7), (0.38, 16.7)] FAIL
+FAIL
+exit code 0

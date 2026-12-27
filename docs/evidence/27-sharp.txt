@@ -1,0 +1,8 @@
+$ python t_scale.py
+360 (640, 360) {'nearest': 25.0, 'box': 27.5, 'bilinear': 39.0, 'bicubic': 37.1, 'lanczos': 33.8, 'fast bilinear': 28.4} sharpness 5.85 of 7.66
+480 (854, 480) {'nearest': 25.6, 'box': 26.8, 'bilinear': 39.2, 'bicubic': 34.4, 'lanczos': 32.4, 'fast bilinear': 35.2} sharpness 5.73 of 7.91
+540 (960, 540) {'nearest': 41.6, 'box': 41.6, 'bilinear': 41.6, 'bicubic': 41.6, 'lanczos': 41.6, 'fast bilinear': 41.6} sharpness 7.97 of 8.34
+720 (960, 540) {'nearest': 41.6, 'box': 41.6, 'bilinear': 41.6, 'bicubic': 41.6, 'lanczos': 41.6, 'fast bilinear': 41.6} sharpness 7.97 of 8.34
+1080 (960, 540) {'nearest': 41.6, 'box': 41.6, 'bilinear': 41.6, 'bicubic': 41.6, 'lanczos': 41.6, 'fast bilinear': 41.6} sharpness 7.97 of 8.34
+2160 (3840, 2160) {'nearest': 27.9, 'box': 27.9, 'bilinear': 36.4, 'bicubic': 43.6, 'lanczos': 39.5, 'fast bilinear': 21.6} sharpness 2.08 of 2.29
+exit code 0

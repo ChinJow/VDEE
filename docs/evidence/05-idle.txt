@@ -1,0 +1,4 @@
+$ python t_idle.py
+vdtest.exe: 0.0009 % of a core, -0.80 switches/s, 2.9 MB committed, 0.1 MB own, 2 threads, 255 handles
+vdtest-old.exe: 0.0828 % of a core, 69.52 switches/s, 2.4 MB committed, 1.7 MB own, 2 threads, 224 handles
+exit code 0

@@ -1,0 +1,11 @@
+$ python t_after.py
+fresh                               2.9 MB committed,   0.2 own, 261 handles, 4 threads: 3 x ntdll.dll 0.0000 %, 1 x main 0.2404 %
+12 s after the page                15.9 MB committed,   0.3 own, 396 handles, 22 threads: 19 x ntdll.dll 0.0000 %, 1 x main 0.2255 %, 1 x crypt32.dll 0.0000 %, 1 x combase.dll 0.0000 %
+40 s after the page                15.3 MB committed,   2.0 own, 393 handles, 18 threads: 16 x ntdll.dll 0.0000 %, 1 x main 0.2249 %, 1 x combase.dll 0.0000 %
+90 s after the page                15.3 MB committed,   2.2 own, 393 handles, 18 threads: 16 x ntdll.dll 0.0000 %, 1 x main 0.2187 %, 1 x combase.dll 0.0000 %
+fresh                               2.9 MB committed,   0.2 own, 261 handles, 4 threads: 3 x ntdll.dll 0.0000 %, 1 x main 0.2395 %
+12 s after the recording           14.3 MB committed,   0.3 own, 413 handles, 15 threads: 12 x ntdll.dll 0.0000 %, 1 x main 0.2626 %, 1 x crypt32.dll 0.0000 %, 1 x combase.dll 0.0000 %
+40 s after the recording           12.4 MB committed,   1.6 own, 410 handles, 11 threads: 9 x ntdll.dll 0.0000 %, 1 x main 0.2195 %, 1 x combase.dll 0.0000 %
+90 s after the recording           12.4 MB committed,   1.7 own, 409 handles, 11 threads: 9 x ntdll.dll 0.0000 %, 1 x main 0.2131 %, 1 x combase.dll 0.0000 %
+all but the main thread at the end, % of a core: [0.0, 0.0] PASS
+exit code 0

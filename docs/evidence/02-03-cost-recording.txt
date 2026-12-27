@@ -1,0 +1,7 @@
+# The filmed window is 962 x 572 (a small one, not 1080p) and moves 60 times a second. Quiet PC, 6 turns.
+# Percent of one core, average and standard error. "old" is the first version. What my test copy needs to read its orders is counted apart, in the brackets.
+$ whole2.py 6 8 old / new / new with the usual scene, in turns
+  2.26 +-0.06 % (without my commands'   0.20 +-0.00 %), committed 103.73 +-0.51 MB, own working set  38.84 +-0.16 MB   old
+  0.94 +-0.01 % (without my commands'   0.28 +-0.00 %), committed 105.46 +-0.41 MB, own working set   5.05 +-0.02 MB   new exe=out/release/vdtest-r5.exe
+  1.07 +-0.01 % (without my commands'   0.28 +-0.00 %), committed 113.77 +-0.36 MB, own working set   5.39 +-0.06 MB   new exe=out/release/vdtest-r5.exe studio=true file=scene_typical.txt
+exit code 0

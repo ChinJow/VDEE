@@ -1,0 +1,23 @@
+$ python t_weak.py 1 ../out-lab4w/debug/vdlab4.exe
+4K 60/s, 15 ms a picture, content 30, one standstill of 0.2 s
+    out-lab4w    58 a second,   9 missing in 4.2 s;  24 new ones a second, longest standstill 233 ms
+4K 61/s (all phases), 15 ms a picture, content 30, one standstill of 0.2 s
+    out-lab4w    59 a second,  11 missing in 4.2 s;  28 new ones a second, longest standstill 246 ms
+4K 36/s (as 60/s on a screen with 100 Hz), 24 ms a picture, content 12, one standstill of 0.2 s
+    out-lab4w    36 a second,   3 missing in 4.2 s;  12 new ones a second, longest standstill  83 ms
+DISTURBED: my window was minimised or hidden in 0 of 10 pictures, longest wait for one 667 ms
+4K 60/s, 15 ms a picture, nothing moves, one standstill of 0.2 s
+    out-lab4w    57 a second,  12 missing in 4.2 s;   1 new ones a second, longest standstill 667 ms
+4K 60/s, 15 ms a picture, content 60, one standstill of 0.2 s
+    out-lab4w    58 a second,   9 missing in 4.2 s;  52 new ones a second, longest standstill 350 ms
+4K 60/s, 20 ms a picture, content 60
+    out-lab4w    51 a second,  40 missing in 4.2 s;  50 new ones a second, longest standstill  50 ms
+4K 60/s, 20 ms a picture, content 30
+    out-lab4w    50 a second,  45 missing in 4.2 s;  30 new ones a second, longest standstill  33 ms
+1080p 60/s, 25 ms a picture, content 60
+    out-lab4w    41 a second,  81 missing in 4.3 s;  41 new ones a second, longest standstill  83 ms
+4K 120/s, this card as it is, content 60
+    out-lab4w   111 a second,  39 missing in 4.2 s;  56 new ones a second, longest standstill  50 ms
+4K 120/s, this card as it is, content 30
+    out-lab4w   111 a second,  38 missing in 4.2 s;  30 new ones a second, longest standstill  33 ms
+exit code 0

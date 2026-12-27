@@ -1,0 +1,17 @@
+$ python t_msmf.py
+fps30.mp4          h264 962x572 55 pictures; Windows shows 55 of 962x572; the middle one against ffmpeg's one before, same, one after: mean difference 4.90, 2.38, 4.52 of 255 PASS
+hevc.mp4           hevc 962x572 118 pictures; Windows shows 118 of 992x576; the middle one against ffmpeg's one before, same, one after: mean difference 4.09, 2.89, 4.17 of 255 PASS
+k4.mp4             h264 3632x2160 117 pictures; Windows shows 117 of 3632x2160; the middle one against ffmpeg's one before, same, one after: mean difference 4.37, 1.26, 3.16 of 255 PASS
+k4h.mp4            hevc 3632x2160 118 pictures; Windows shows 118 of 3648x2176; the middle one against ffmpeg's one before, same, one after: mean difference 4.08, 1.22, 3.97 of 255 PASS
+p1440.mp4          h264 2422x1440 118 pictures; Windows shows 118 of 2422x1440; the middle one against ffmpeg's one before, same, one after: mean difference 3.22, 1.46, 2.93 of 255 PASS
+program.mp4        h264 960x540 160 pictures; Windows shows 160 of 960x540; the middle one against ffmpeg's one before, same, one after: mean difference 0.36, 0.34, 0.31 of 255 PASS
+size.mp4           h264 962x572 117 pictures; Windows shows 117 of 962x572; the middle one against ffmpeg's one before, same, one after: mean difference 2.88, 2.11, 2.81 of 255 PASS
+sizeplain.mp4      h264 962x572 118 pictures; Windows shows 118 of 962x572; the middle one against ffmpeg's one before, same, one after: mean difference 3.17, 1.69, 2.68 of 255 PASS
+square.mp4         h264 572x572 118 pictures; Windows shows 118 of 572x572; the middle one against ffmpeg's one before, same, one after: mean difference 12.47, 2.34, 12.35 of 255 PASS
+steady.mp4         h264 962x572 116 pictures; Windows shows 116 of 962x572; the middle one against ffmpeg's one before, same, one after: mean difference 3.71, 2.56, 5.73 of 255 PASS
+steady30.mp4       h264 962x572 59 pictures; Windows shows 59 of 962x572; the middle one against ffmpeg's one before, same, one after: mean difference 7.50, 2.52, 6.68 of 255 PASS
+upright.mp4        h264 720x1280 117 pictures; Windows shows 117 of 720x1280; the middle one against ffmpeg's one before, same, one after: mean difference 13.32, 1.68, 13.00 of 255 PASS
+windows.mp4        h264 962x572 114 pictures; Windows shows 114 of 962x572; the middle one against ffmpeg's one before, same, one after: mean difference 3.68, 2.48, 4.35 of 255 PASS
+windowsplain.mp4   hevc 962x572 113 pictures; Windows shows 113 of 992x576; the middle one against ffmpeg's one before, same, one after: mean difference 5.23, 2.62, 4.29 of 255 PASS
+PASS
+exit code 0

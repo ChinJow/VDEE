@@ -1,0 +1,4 @@
+$ python t_fix14.py debug start
+start beside a replay: [16.7, 11.1, 10.9, 20.7, 10.1, 13.3, 21.4, 12.7] ms
+start after a countdown: [1.1, 1.1, 1.1, 1.1] ms
+exit code 0

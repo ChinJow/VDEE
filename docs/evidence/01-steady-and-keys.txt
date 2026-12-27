@@ -1,0 +1,7 @@
+$ python t_keys4.py ../out-lab4/debug/vdlab4.exe
+vdlab4.exe   steady 60         153 pictures, 57 of them key pictures; 0 odd steps [] PASS
+vdlab4.exe   steady 30         77 pictures, 54 of them key pictures; 0 odd steps [] PASS
+vdlab4.exe   steady 60, scene  154 pictures, 56 of them key pictures; 0 odd steps [] PASS
+vdlab4.exe   steady 10         26 pictures, 23 of them key pictures; 0 odd steps [] PASS
+PASS
+exit code 0

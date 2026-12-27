@@ -1,0 +1,47 @@
+$ python v_core.py
+7: Glow lies at the pointer: off by [(1.0, 1.0)] pixels  PASS
+7: Ring lies at the pointer: off by [(1.0, 0.0)] pixels  PASS
+7: Spotlight lies at the pointer: off by [(0.0, 0.0)] pixels  PASS
+7: left click shorter than a picture sends out a ring: 24 pictures, 24 to 86 wide, centres [(0.0, 0.0), (1.0, 0.0), (1.0, 1.0)]  PASS
+7: right click shorter than a picture sends out a ring: 24 pictures, 24 to 86 wide, centres [(0.0, 0.0), (1.0, 0.0), (1.0, 1.0)]  PASS
+8: zoom 150 % reaches the edges and shows nothing beyond: the 6 pixel border is [[9, 8], [8, 8], [8, 8], [9, 8]] thick, expected 9  PASS
+8: zoom 200 % reaches the edges and shows nothing beyond: the 6 pixel border is [[12, 12], [12, 12], [12, 12], [12, 12]] thick, expected 12  PASS
+8: zoom 400 % reaches the edges and shows nothing beyond: the 6 pixel border is [[24, 24], [24, 24], [24, 24], [24, 24]] thick, expected 24  PASS
+10: letters are not shown by "Shortcuts": 0 bright pixels  PASS
+10: Ctrl + S is shown: 1567 bright pixels  PASS
+10: letters are shown by "Everything typed": 3650 bright pixels  PASS
+10: W lights up while it is held: [(0.98, 1.22, (284, 152, 327, 191))]  PASS
+10: left and right mouse button light up one after the other, side by side: [(1.48, 1.72, (119, 102, 200, 220)), (1.98, 2.22, (182, 102, 272, 220))]  PASS
+11: every picture of the GIF is shown for its own 500 ms: [500, 500, 500, 500, 500, 500, 500, 500, 500]  PASS
+11: the recording time counts seconds: changes at [1.02, 2.02, 3.02, 4.02, 5.02]  PASS
+11: the counter counts up by shortcut: changes at [2.2, 2.83]  PASS
+    picture 11-things.png taken at about 05:12:15
+12: the mouth is open while the microphone hears something, and only then: loud from 1.42 to 2.17, open [(1.42, 2.27)]; 0 to 702 pixels of its inside  PASS
+12: the real microphone tells its level: greatest level in 3 s: 0.001745 of 1  PASS
+12: microphone off in VDRelay: the mouth stays closed: 0 pixels  PASS
+13: green pixels without and with taking out the green: 203994 and 20, of those 0 on the edge of what is left (inside, the film has a rainbow of its own with yellow-green); what is left of the picture: 39019 pixels  PASS
+13: the film moves: 127 of 127 pictures  PASS
+14: where the page is empty the window is seen: [31, 31, 31]  PASS
+14: half solid blue is mixed with it: [16, 15, 141]  PASS
+14: it is seen up to its corners: first corner up to 190, last one [10, 251, 9]  PASS
+14: it is animated: 60 new pictures of the page a second  PASS
+14: the same page in two sizes: the last corner of both: [[41, 241, 39], [9, 251, 0]]  PASS
+    red pixels [] zoom at 0.92
+15: zoomed in four times with the mouse moving about, the covered red is never seen: 221 pictures; the cover is up to 520 pixels wide  PASS
+15: a grid of 8 pixels under a soft blur cannot be seen any more: contrast 99 -> 0.0  PASS
+15: a grid of 8 pixels under blocks cannot be seen any more: contrast 99 -> 0.0  PASS
+24: Upright 540 x 960 follows the mouse and never leaves the window: shows 320-606 (mouse at 480), then 625-922 (mouse at 860), then 0-297 (mouse at 20); largest step 87  PASS
+24: Upright: the whole window on a background: window at (0, 328, 540, 632) of 540 x 960  PASS
+24: Square 540 x 540 follows the mouse and never leaves the window: shows 207-727 (mouse at 480), then 418-945 (mouse at 860), then 19-542 (mouse at 20); largest step 53  PASS
+24: Square: the whole window on a background: window at (0, 118, 540, 422) of 540 x 540  PASS
+26: space around the picture: (96, 54, 864, 486) of 960 x 540  PASS
+26: its corners are round:   PASS
+26: the background goes from one colour to the other: [250, 0, 2] to [3, 0, 250]  PASS
+26: a shadow lies around it: brightness below the edge [177, 192, 218, 242, 253], at the border of the video 251  PASS
+17: pictures of the preview a second, five times two seconds: [30.0, 29.0, 30.0, 29.0, 30.0]  PASS
+    window (860, 1360, 3)
+    preview scale 0.7917
+17: red plate: video against preview: video (220, 102, 358, 168), preview (174, 81, 283, 133), difference in pixels of the video [-0.2, 0.3, -0.5, 0.0]  PASS
+17: blue plate: video against preview: video (510, 190, 682, 242), preview (403, 151, 540, 191), difference in pixels of the video [-0.9, 0.7, 0.1, -0.7]  PASS
+not passed: none
+exit code 0

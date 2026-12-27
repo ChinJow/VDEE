@@ -1,0 +1,15 @@
+$ python t_lost.py out-lab4e/debug/vdlab4.exe
+60                   times even   out-lab4e    172 pictures from Windows, 0 of them never shown; 172 drawn new, 0 drawn again; steps in ms {17: 171} PASS
+60                   times uneven out-lab4e    172 pictures from Windows, 0 of them never shown; 172 drawn new, 0 drawn again; steps in ms {16: 26, 17: 145} PASS
+30                   times even   out-lab4e    86 pictures from Windows, 1 of them never shown; 85 drawn new, 1 drawn again; steps in ms {20: 1, 33: 82, 34: 1, 46: 1} PASS
+30                   times uneven out-lab4e    86 pictures from Windows, 1 of them never shown; 85 drawn new, 1 drawn again; steps in ms {21: 1, 32: 13, 33: 1, 34: 69, 46: 1} PASS
+120                  times even   out-lab4e    171 pictures from Windows, 0 of them never shown; 171 drawn new, 2 drawn again; steps in ms {4: 1, 8: 1, 13: 1, 17: 169} PASS
+120                  times uneven out-lab4e    172 pictures from Windows, 0 of them never shown; 172 drawn new, 4 drawn again; steps in ms {4: 2, 5: 1, 6: 1, 12: 2, 13: 1, 16: 26, 17: 142} PASS
+steady 60            times even   out-lab4e    171 pictures from Windows, 0 of them never shown; 170 drawn new, 0 drawn again; steps in ms {17: 169} PASS
+steady 60            times uneven out-lab4e    170 pictures from Windows, 0 of them never shown; 170 drawn new, 1 drawn again; steps in ms {17: 170} PASS
+steady 60, scenes    times even   out-lab4e    164 pictures from Windows, 8 of them never shown; 156 drawn new, 8 drawn again; steps in ms {17: 163} PASS
+steady 60, scenes    times uneven out-lab4e    164 pictures from Windows, 7 of them never shown; 156 drawn new, 7 drawn again; steps in ms {17: 162} PASS
+steady 120, scenes   times even   out-lab4e    164 pictures from Windows, 0 of them never shown; 164 drawn new, 163 drawn again; steps in ms {8: 326} PASS
+steady 120, scenes   times uneven out-lab4e    164 pictures from Windows, 1 of them never shown; 163 drawn new, 164 drawn again; steps in ms {8: 326} PASS
+PASS
+exit code 0

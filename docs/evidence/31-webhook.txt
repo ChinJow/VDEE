@@ -1,0 +1,5 @@
+$ python t_hook.py debug
+as it is: 1 message(s) to /hook, file 1.86 MB, 4.08 s; arrived 1.86 MB (limit 10 MB), 962x572, 4.08 s, ['h264', 'aac'], the same file: True, errors: none; ['message: Recording saved | 0:04  ·  1.9 MB  ·  sending…', 'message: Sent to your webhook | 1.9 MB'] PASS
+made smaller: 1 message(s) to /hook, file 7.49 MB, 4.16 s; arrived 0.93 MB (limit 1 MB), 962x572, 4.16 s, ['h264', 'aac'], the same file: False, errors: none; ['message: Recording saved | 0:04  ·  7.5 MB  ·  sending…', 'message: Sent to your webhook | As a smaller copy, 927 KB'] PASS
+PASS
+exit code 0

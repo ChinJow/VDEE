@@ -1,0 +1,9 @@
+$ python t_files2.py
+1360 860  visible
+locked: it knows ['Scene 1'] ['message: Some of your scenes could not be read | Please check them in Settings, under Studio']
+   changed while still locked: (['Scene 1'], ['[Cat]']) ['message: Your scenes could not be saved | The process cannot access the file because it is being used by another process. (os error 32)']
+   file untouched while locked: True
+   after it was let go: (['Scene 1'], ['[Text]']) old one kept: True
+a picture of 65000 x 65000: ['message: Recording saved | 0:02  ·  17 KB']
+   still running with 151 MB
+exit code 0

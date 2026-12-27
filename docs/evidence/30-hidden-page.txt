@@ -1,0 +1,8 @@
+$ python t_covered.py
+window at 8280 86 1360 860
+open:           preview 1.53 %, whole program 2.1 %, threads 37, microphone [1]
+just covered:   preview 0.75 %, whole program 1.6 %, threads 38, microphone [1]
+covered longer: preview 0.03 %, whole program 0.0 %, threads 37, microphone [0]
+works again after 0.46 s
+open again:     preview 1.52 %, whole program 1.6 %, threads 39, microphone [1]
+exit code 0

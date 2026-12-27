@@ -1,0 +1,11 @@
+name: An idea
+description: Something VDEE should do
+labels: [idea]
+body:
+  - type: textarea
+    id: want
+    attributes:
+      label: What do you want to do that you cannot do now?
+      description: The situation helps more than the solution.
+    validations:
+      required: true

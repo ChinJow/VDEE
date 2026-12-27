@@ -1,0 +1,20 @@
+$ python t_back2.py
+--- 0: 71 pictures (540, 960, 3)
+1.09..3.10  secret      0 cover 518400 window      0 black      0
+4.53..4.53  secret      0 cover  25312 window 491728 black      0
+4.55..4.65  secret      0 cover      0 window 161280 black      0
+4.67..5.53  secret      0 cover  25312 window 491739 black      0
+without a cover: [4.55, 4.6, 4.62, 4.63, 4.65]
+--- 1: 90 pictures (540, 960, 3)
+1.16..1.16  secret      0 cover 518400 window      0 black      0
+1.68..1.68  secret      0 cover 161280 window      0 black      0
+1.87..1.90  secret      0 cover      0 window 161280 black      0
+1.92..2.85  secret      0 cover  25312 window 491739 black      0
+without a cover: [1.87, 1.88, 1.9]
+--- 2: 91 pictures (540, 960, 3)
+1.10..1.10  secret      0 cover 518400 window      0 black      0
+1.63..1.63  secret      0 cover 161280 window      0 black      0
+1.80..1.85  secret      0 cover      0 window 161280 black      0
+1.87..2.75  secret      0 cover  25312 window 491739 black      0
+without a cover: [1.8, 1.82, 1.83, 1.85]
+exit code 0

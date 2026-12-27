@@ -1,0 +1,27 @@
+$ python t_hand3.py
+expected in the window: 332, 230 to 548, 338
+window: 960 x 540, 36 pictures; place of the cover [(0.0, (332, 230, 548, 338))]
+part at 100, 100: expected 272, 170 to 488, 278
+part of the screen: 800 x 440, 45 pictures; place of the cover [(0.0, (272, 170, 488, 278))]
+window moved by 120, 60 while recorded: the cover stays on the same place in the window (332, 230)
+moved: 960 x 540, 80 pictures; place of the cover [(0.0, (332, 230, 548, 338))]
+begun after it was moved: expected 212, 170 to 428, 278
+begun elsewhere: 960 x 540, 33 pictures; place of the cover [(0.0, (212, 170, 428, 278))]
+minimised when the recording begins: all covered until it is back
+minimised: 914 x 160, 65 pictures; place of the cover [(0.0, (0, 0, 914, 160)), (0.08, None), (0.15, (414, 68, 478, 100))]
+another scene while it is minimised: from 332, 230 to 524, 230 as soon as it is back
+minimised in between: 960 x 540, 96 pictures; place of the cover [(0.0, (332, 230, 548, 338)), (1.03, (0, 0, 960, 540)), (1.65, (0, 186, 960, 354)), (1.68, None), (1.75, (524, 230, 740, 338))]
+started 264.5 ms after the wish
+message: Recording saved | 0:01  ·  7 KB
+started 185.3 ms after the wish
+message: Recording saved | 0:01  ·  7 KB
+started 187.5 ms after the wish
+message: Recording saved | 0:01  ·  11 KB
+started 180.0 ms after the wish
+message: Recording saved | 0:01  ·  7 KB
+started 3140.2 ms after the wish
+message: Recording saved | 0:01  ·  10 KB
+started 178.8 ms after the wish
+message: Other |
+message: Recording saved | 0:03  ·  17 KB
+exit code 0

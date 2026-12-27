@@ -1,0 +1,8 @@
+$ python t_start.py
+without scene: seconds that are missing in the file: ['0.34', '0.24']
+with    scene: seconds that are missing in the file: ['0.32', '0.27']
+without scene: seconds that are missing in the file: ['0.38', '0.25']
+with    scene: seconds that are missing in the file: ['0.34', '0.24']
+without scene: seconds that are missing in the file: ['0.32', '0.29']
+with    scene: seconds that are missing in the file: ['0.30', '0.26']
+exit code 0

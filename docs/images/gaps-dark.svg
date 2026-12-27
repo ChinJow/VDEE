@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="220" viewBox="0 0 820 220" role="img" aria-label="Timeline: the first version has 35 gaps in 80 seconds, up to 67 ms long. Today there are none." font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<text x="0" y="18" font-size="16" fill="#f0f6fc" font-weight="600">Gaps in 80 seconds of video</text>
+<text x="0" y="40" font-size="13" fill="#9198a1" >Both versions film the same window at the same moment. Each mark is a moment without a new picture, as high as the gap was long.</text>
+<text x="0" y="102" font-size="14" fill="#f0f6fc" font-weight="600">First version</text>
+<text x="0" y="120" font-size="13" fill="#9198a1" >35 gaps</text>
+<path d="M150 122.5H806" stroke="#3d444d"/>
+<text x="0" y="170" font-size="14" fill="#f0f6fc" font-weight="600">Today</text>
+<text x="0" y="188" font-size="13" fill="#9198a1" >0 gaps</text>
+<path d="M150 190.5H806" stroke="#3d444d"/>
+<path d="M170.3 122v-34.0a2 2 0 0 1 2 -2h0a2 2 0 0 1 2 2v34.0z" fill="#6e7681"/>
+<path d="M225.9 122v-21.8a2 2 0 0 1 2 -2h0a2 2 0 0 1 2 2v21.8z" fill="#6e7681"/>
+<path d="M230.8 122v-21.8a2 2 0 0 1 2 -2h0a2 2 0 0 1 2 2v21.8z" fill="#6e7681"/>
+<path d="M235.3 122v-21.8a2 2 0 0 1 2 -2h0a2 2 0 0 1 2 2v21.8z" fill="#6e7681"/>
+<path d="M270.8 122v-21.8a2 2 0 0 1 2 -2h0a2 2 0 0 1 2 2v21.8z" fill="#6e7681"/>
+<path d="M282.6 122v-21.8a2 2 0 0 1 2 -2h0a2 2 0 0 1 2 2v21.8z" fill="#6e7681"/>
+<path d="M356.1 122v-21.8a2 2 0 0 1 2 -2h0a2 2 0 0 1 2 2v21.8z" fill="#6e7681"/>
+<path d="M435.7 122v-34.0a2 2 0 0 1 2 -2h0a2 2 0 0 1 2 2v34.0z" fill="#6e7681"/>
+<path d="M489.8 122v-21.8a2 2 0 0 1 2 -2h0a2 2 0 0 1 2 2v21.8z" fill="#6e7681"/>
+<path d="M542.2 122v-21.8a2 2 0 0 1 2 -2h0a2 2 0 0 1 2 2v21.8z" fill="#6e7681"/>
+<path d="M545.9 122v-34.0a2 2 0 0 1 2 -2h0a2 2 0 0 1 2 2v34.0z" fill="#6e7681"/>
+<path d="M555.0 122v-34.0a2 2 0 0 1 2 -2h0a2 2 0 0 1 2 2v34.0z" fill="#6e7681"/>
+<path d="M568.0 122v-21.8a2 2 0 0 1 2 -2h0a2 2 0 0 1 2 2v21.8z" fill="#6e7681"/>
+<path d="M623.0 122v-46.2a2 2 0 0 1 2 -2h0a2 2 0 0 1 2 2v46.2z" fill="#6e7681"/>
+<path d="M760.5 122v-46.2a2 2 0 0 1 2 -2h0a2 2 0 0 1 2 2v46.2z" fill="#6e7681"/>
+<path d="M765.9 122v-21.8a2 2 0 0 1 2 -2h0a2 2 0 0 1 2 2v21.8z" fill="#6e7681"/>
+<text x="617.0260000000001" y="82.76" font-size="13" fill="#f0f6fc" text-anchor="end">67 ms</text>
+<text x="150.0" y="212" font-size="12" fill="#9198a1" >0 s</text>
+<text x="314.0" y="212" font-size="12" fill="#9198a1" text-anchor="middle">20 s</text>
+<text x="478.0" y="212" font-size="12" fill="#9198a1" text-anchor="middle">40 s</text>
+<text x="642.0" y="212" font-size="12" fill="#9198a1" text-anchor="middle">60 s</text>
+<text x="806.0" y="212" font-size="12" fill="#9198a1" text-anchor="end">80 s</text>
+</svg>

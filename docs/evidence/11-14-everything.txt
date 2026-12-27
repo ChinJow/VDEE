@@ -1,0 +1,8 @@
+$ python t_live.py debug
+ffplay 2026-12-27 04-34-06.mp4 962 572 343 pictures in 5.695689 gaps 9.9 19.2 []
+listening true
+started 482.4 ms after the wish
+late 527
+listening false
+message: Recording saved | 0:06  ·  2.6 MB
+exit code 0

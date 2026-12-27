@@ -1,0 +1,54 @@
+# A window of 1920 x 1080 that moves 60 times a second is filmed, or (replay_1) the whole 1920 x 1080 screen is kept in memory.
+# A game runs on the same PC, and another program uses the card's encoder as well. The second line is the load of the graphics card and of its encoder.
+# Percent of one core, average and standard error. "old" is the first version. What my test copy needs to read its orders is counted apart, in the brackets.
+# "own working set" is the memory that Task Manager shows.
+$ python whole3.py 6 7 old new "new studio=true file=scene_typical.txt" "new VD_SCREEN=1 do=replay_1"
+the PC before: 42 % of all threads busy
+40 %, 26 %
+  4.20 +-0.42 % (without my commands'   0.27 +-0.01 %), committed 110.68 +-0.27 MB, own working set  40.07 +-0.09 MB   old
+      each run: 3.15  5.55  4.79  4.84  3.97  2.92
+  1.66 +-0.16 % (without my commands'   0.36 +-0.01 %), committed 142.61 +-0.32 MB, own working set   6.36 +-0.14 MB   new
+      each run: 1.82  1.30  2.19  1.99  1.43  1.24
+  2.05 +-0.16 % (without my commands'   0.42 +-0.03 %), committed 157.73 +-1.06 MB, own working set   6.82 +-0.19 MB   new studio=true file=scene_typical.txt
+      each run: 2.43  1.82  2.26  2.47  1.79  1.53
+  1.88 +-0.11 % (without my commands'   0.38 +-0.01 %), committed 147.42 +-1.93 MB, own working set   7.01 +-0.82 MB   new VD_SCREEN=1 do=replay_1
+      each run: 1.63  1.85  1.65  2.31  2.13  1.72
+   file: h264 1920x1080, 484 pictures in 9.3 s, longest step 167 ms    old
+   file: h264 1920x1080, 543 pictures in 9.6 s, longest step 50 ms    old
+   file: h264 1920x1080, 534 pictures in 9.2 s, longest step 133 ms    old
+   file: h264 1920x1080, 554 pictures in 9.2 s, longest step 50 ms    old
+   file: h264 1920x1080, 510 pictures in 9.6 s, longest step 433 ms    old
+   file: h264 1920x1080, 495 pictures in 9.1 s, longest step 583 ms    old
+   file: h264 1920x1080, 531 pictures in 9.4 s, longest step 50 ms    new
+   file: h264 1920x1080, 539 pictures in 9.4 s, longest step 50 ms    new
+   file: h264 1920x1080, 538 pictures in 9.4 s, longest step 99 ms    new
+   file: h264 1920x1080, 511 pictures in 9.4 s, longest step 83 ms    new
+   file: h264 1920x1080, 551 pictures in 9.3 s, longest step 50 ms    new
+   file: h264 1920x1080, 545 pictures in 9.4 s, longest step 50 ms    new
+   file: h264 1920x1080, 553 pictures in 9.4 s, longest step 33 ms    new studio=true file=scene_typical.txt
+   file: h264 1920x1080, 529 pictures in 9.4 s, longest step 50 ms    new studio=true file=scene_typical.txt
+   file: h264 1920x1080, 543 pictures in 9.3 s, longest step 67 ms    new studio=true file=scene_typical.txt
+   file: h264 1920x1080, 558 pictures in 9.3 s, longest step 33 ms    new studio=true file=scene_typical.txt
+   file: h264 1920x1080, 535 pictures in 9.3 s, longest step 84 ms    new studio=true file=scene_typical.txt
+   file: h264 1920x1080, 551 pictures in 9.3 s, longest step 49 ms    new studio=true file=scene_typical.txt
+the PC after: 32 % of all threads busy
+42 %, 22 %
+
+# A shorter series a few minutes before, 4 turns:
+$ python whole3.py 4 8 old new "new studio=true file=scene_typical.txt" "new VD_SCREEN=1 do=replay_1"
+  4.17 +-0.37 % (without my commands'   0.26 +-0.01 %), committed 110.22 +-0.35 MB, own working set  40.01 +-0.10 MB   old
+  1.94 +-0.19 % (without my commands'   0.35 +-0.01 %), committed 142.72 +-0.42 MB, own working set   6.75 +-0.01 MB   new
+  2.13 +-0.20 % (without my commands'   0.51 +-0.07 %), committed 157.01 +-0.64 MB, own working set   7.17 +-0.16 MB   new studio=true file=scene_typical.txt
+  2.02 +-0.07 % (without my commands'   0.35 +-0.01 %), committed 153.37 +-2.09 MB, own working set   9.39 +-1.27 MB   new VD_SCREEN=1 do=replay_1
+   file: h264 1920x1080, 603 pictures in 10.2 s, longest step 50 ms    old
+   file: h264 1920x1080, 567 pictures in 10.3 s, longest step 132 ms    old
+   file: h264 1920x1080, 611 pictures in 10.2 s, longest step 49 ms    old
+   file: h264 1920x1080, 610 pictures in 10.2 s, longest step 33 ms    old
+   file: h264 1920x1080, 548 pictures in 10.4 s, longest step 250 ms    new
+   file: h264 1920x1080, 589 pictures in 10.5 s, longest step 50 ms    new
+   file: h264 1920x1080, 596 pictures in 10.3 s, longest step 100 ms    new
+   file: h264 1920x1080, 598 pictures in 10.8 s, longest step 100 ms    new
+   file: h264 1920x1080, 588 pictures in 10.4 s, longest step 217 ms    new studio=true file=scene_typical.txt
+   file: h264 1920x1080, 587 pictures in 10.4 s, longest step 67 ms    new studio=true file=scene_typical.txt
+   file: h264 1920x1080, 607 pictures in 10.4 s, longest step 50 ms    new studio=true file=scene_typical.txt
+   file: h264 1920x1080, 620 pictures in 10.3 s, longest step 33 ms    new studio=true file=scene_typical.txt

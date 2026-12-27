@@ -1,0 +1,7 @@
+$ python t_count.py
+called off after 1 s: new files 0
+the file begins 3.081 s after the click; 962x572, 1.310389 s PASS
+the file begins 3.057 s after the click; 962x572, 1.310411 s PASS
+the file begins 3.079 s after the click; 962x572, 1.293944 s PASS
+PASS
+exit code 0

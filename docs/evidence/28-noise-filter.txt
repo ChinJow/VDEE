@@ -1,0 +1,6 @@
+$ python t_clean.py
+clean false: microphone streams [1], 2.7 % of a core, messages [], ['AudioSes.dll']
+   after it: [0]
+clean true: microphone streams [1], 1.2 % of a core, messages [], ['AudioSes.dll']
+   after it: [0]
+exit code 0

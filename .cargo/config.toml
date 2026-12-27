@@ -1,0 +1,10 @@
+# Private to this PC and not needed to build: takes the account name out of the program, see local.toml.
+include = [{ path = "local.toml", optional = true }]
+
+[target.x86_64-pc-windows-msvc]
+rustflags = [
+    # The C++ runtime is not a part of Windows, so it goes into the program. The C runtime (ucrt) is one and stays outside.
+    "-C", "target-feature=+crt-static",
+    "-C", "link-arg=/NODEFAULTLIB:libucrt.lib",
+    "-C", "link-arg=/DEFAULTLIB:ucrt.lib",
+]

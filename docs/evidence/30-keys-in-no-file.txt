@@ -1,0 +1,9 @@
+$ python t_nokeys.py debug
+   not readable: temp2\vdrelay-replay-00000016d6e4d580.tmp [Errno 13] Permission denied: 'temp2\\vdrelay-replay-00000016d6e4d580.tmp'
+while it is recorded: 205 files, 5.6 MB looked through
+   not readable: temp2\vdrelay-replay-00000016d6e4d580.tmp [Errno 13] Permission denied: 'temp2\\vdrelay-replay-00000016d6e4d580.tmp'
+recording and replay saved: 206 files, 5.7 MB looked through
+green pixels where the keys are shown: at most 1446
+program ended: 206 files, 5.7 MB looked through
+found: [] PASS
+exit code 0

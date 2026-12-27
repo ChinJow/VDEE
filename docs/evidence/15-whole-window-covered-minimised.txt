@@ -1,0 +1,12 @@
+$ python t_min.py debug
+from the start: 914 x 160, 55 pictures; percent blue, red, green, black: [(0.0, 6, (100, 0, 0, 0)), (0.22, 49, (31, 0, 0, 0))] green in 0
+in between: 960 x 540, 91 pictures; percent blue, red, green, black: [(0.0, 35, (100, 0, 0, 0)), (1.03, 3, (31, 0, 0, 0)), (1.22, 53, (100, 0, 0, 0))] green in 0
+in between, other scene: 960 x 540, 88 pictures; percent blue, red, green, black: [(0.0, 35, (100, 0, 0, 0)), (1.03, 1, (0, 100, 0, 0)), (1.5, 5, (0, 31, 0, 0)), (1.77, 47, (0, 100, 0, 0))] green in 0
+from the start: 914 x 160, 53 pictures; percent blue, red, green, black: [(0.0, 3, (0, 100, 0, 0)), (0.08, 50, (0, 31, 0, 0))] green in 0
+in between: 960 x 540, 88 pictures; percent blue, red, green, black: [(0.0, 35, (0, 100, 0, 0)), (1.18, 4, (0, 31, 0, 0)), (1.42, 49, (0, 100, 0, 0))] green in 0
+in between, other scene: 960 x 540, 92 pictures; percent blue, red, green, black: [(0.0, 34, (0, 100, 0, 0)), (1.15, 1, (100, 0, 0, 0)), (1.67, 2, (31, 0, 0, 0)), (1.87, 55, (100, 0, 0, 0))] green in 0
+from the start: 914 x 160, 62 pictures; percent blue, red, green, black: [(0.0, 5, (100, 0, 0, 0)), (0.2, 57, (31, 0, 0, 0))] green in 0
+in between: 960 x 540, 86 pictures; percent blue, red, green, black: [(0.0, 36, (100, 0, 0, 0)), (1.17, 5, (31, 0, 0, 0)), (1.42, 45, (100, 0, 0, 0))] green in 0
+in between, other scene: 960 x 540, 91 pictures; percent blue, red, green, black: [(0.0, 34, (100, 0, 0, 0)), (1.16, 1, (0, 100, 0, 0)), (1.65, 2, (0, 31, 0, 0)), (1.85, 54, (0, 100, 0, 0))] green in 0
+PASS 0 pictures with something uncovered
+exit code 0

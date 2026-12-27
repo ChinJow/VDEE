@@ -1,0 +1,23 @@
+name: It works (or not) on my PC
+description: Tell how VDEE runs on your hardware. Good news counts as well
+labels: [hardware]
+body:
+  - type: input
+    id: pc
+    attributes:
+      label: Your PC
+      placeholder: Windows 11 25H2, Core i7-1360P, Intel Iris Xe
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What did you try, and how did it go?
+      placeholder: Recorded a game at 1080p60 for 20 minutes, the file plays everywhere.
+    validations:
+      required: true
+  - type: textarea
+    id: cost
+    attributes:
+      label: "Optional: what .\\tools\\cost.ps1 vdee says while recording"
+      render: text

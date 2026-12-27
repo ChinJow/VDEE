@@ -1,0 +1,20 @@
+$ ../out-lab4/debug/vdlab4.exe lab way=same
+-- same size 1920x1080 -> 1920x1080
+unit - plain shader           Y: most 1 at 960,0  mean +0.064  PSNR 60.1  UV: most 51 at 961,1080  mean +0.004  PSNR 36.3
+unit - big shader             Y: most 1 at 960,0  mean +0.064  PSNR 60.1  UV: most 51 at 961,1080  mean +0.004  PSNR 36.3
+calculated - unit             Y: most 1 at 960,0  mean -0.049  PSNR 61.3  UV: most 51 at 961,1080  mean +0.057  PSNR 36.3
+calculated - plain shader     Y: most 1 at 347,180  mean +0.015  PSNR 66.4  UV: most 1 at 84,1260  mean +0.060  PSNR 60.3
+calculated - big shader       Y: most 1 at 347,180  mean +0.015  PSNR 66.4  UV: most 1 at 84,1260  mean +0.060  PSNR 60.3
+-- smaller 1920x1080 -> 1280x720
+unit - plain shader           Y: most 32 at 2,360  mean +0.079  PSNR 31.6  UV: most 67 at 5,963  mean +0.015  PSNR 28.2
+unit - big shader             Y: most 32 at 2,360  mean +0.079  PSNR 31.6  UV: most 67 at 5,963  mean +0.015  PSNR 28.2
+-- 1440 to 1080 2560x1440 -> 1920x1080
+unit - plain shader           Y: most 44 at 5,540  mean +0.088  PSNR 30.4  UV: most 61 at 95,1451  mean +0.007  PSNR 31.7
+unit - big shader             Y: most 44 at 5,540  mean +0.088  PSNR 30.4  UV: most 61 at 95,1451  mean +0.007  PSNR 31.7
+-- odd size 1001x667 -> 1002x668
+unit - plain shader           Y: most 1 at 501,0  mean +0.075  PSNR 59.2  UV: most 49 at 376,668  mean -0.034  PSNR 33.9
+unit - big shader             Y: most 1 at 501,0  mean +0.075  PSNR 59.2  UV: most 49 at 376,668  mean -0.034  PSNR 33.9
+-- a third 3840x2160 -> 1280x720
+unit - plain shader           Y: most 164 at 0,360  mean +0.082  PSNR 16.0  UV: most 73 at 5,963  mean +0.012  PSNR 27.1
+unit - big shader             Y: most 164 at 0,360  mean +0.082  PSNR 16.0  UV: most 73 at 5,963  mean +0.012  PSNR 27.1
+exit code 0

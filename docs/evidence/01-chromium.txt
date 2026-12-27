@@ -1,0 +1,17 @@
+$ t_browser.py + play.html in the built-in browser of the Claude app, which is Chromium (Chrome/156.0.8078.159); without sound, pictures decoded as told by getVideoPlaybackQuality()
+fps30          962x572    1.832 s played to its end without an error; 55 pictures decoded, 55 in the file; 0 not shown in time PASS
+hevc           962x572    1.967 s played to its end without an error; 118 pictures decoded, 118 in the file; 1 not shown in time PASS
+k4             3632x2160  1.950 s played to its end without an error; 117 pictures decoded, 117 in the file; 0 not shown in time PASS
+k4h            3632x2160  1.967 s played to its end without an error; 118 pictures decoded, 118 in the file; 0 not shown in time PASS
+p1440          2422x1440  1.963 s played to its end without an error; 118 pictures decoded, 118 in the file; 0 not shown in time PASS
+program        960x540    2.752 s played to its end without an error; 160 pictures decoded, 160 in the file; 0 not shown in time PASS
+size           962x572    1.950 s played to its end without an error; 117 pictures decoded, 117 in the file; 0 not shown in time PASS
+sizeplain      962x572    1.967 s played to its end without an error; 118 pictures decoded, 118 in the file; 0 not shown in time PASS
+square         572x572    1.967 s played to its end without an error; 118 pictures decoded, 118 in the file; 0 not shown in time PASS
+steady         962x572    1.933 s played to its end without an error; 116 pictures decoded, 116 in the file; 0 not shown in time PASS
+steady30       962x572    1.967 s played to its end without an error; 59 pictures decoded, 59 in the file; 0 not shown in time PASS
+upright        720x1280   1.950 s played to its end without an error; 117 pictures decoded, 117 in the file; 0 not shown in time PASS
+windows        962x572    1.894 s played to its end without an error; 114 pictures decoded, 114 in the file; 0 not shown in time PASS
+windowsplain   962x572    1.883 s played to its end without an error; 113 pictures decoded, 113 in the file; 0 not shown in time PASS
+PASS
+exit code 0

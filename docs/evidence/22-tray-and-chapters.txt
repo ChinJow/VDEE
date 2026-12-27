@@ -1,0 +1,13 @@
+$ python t_tray.py
+nothing runs   ['[Open menu | Ctrl + Shift + F10]', '[Record this screen | Ctrl + Shift + F11]', '[Videos]', '[Studio]', '[Settings]', '[]', '[Exit]']
+                windows ['VDRelay status']
+"Studio" opens ['VDRelay settings', 'VDRelay status']
+countdown      ['[Open menu | Ctrl + Shift + F10]', '[Cancel the countdown | Ctrl + Shift + F11]', '[Videos]', '[Studio]', '[Settings]', '[]', '[Exit]']
+   called off  ['[Open menu | Ctrl + Shift + F10]', '[Record this screen | Ctrl + Shift + F11]', '[Videos]', '[Studio]', '[Settings]', '[]', '[Exit]']
+recording      ['[Open menu | Ctrl + Shift + F10]', '[Stop and save | Ctrl + Shift + F11]', '[Pause recording | Ctrl + Shift + F9]', '[Add a marker]', '[Draw on the screen]', '[Videos]', '[Studio]', '[Settings]', '[]', '[Exit]']
+paused         ['[Open menu | Ctrl + Shift + F10]', '[Stop and save | Ctrl + Shift + F11]', '[Continue recording | Ctrl + Shift + F9]', '[Add a marker]', '[Draw on the screen]', '[Videos]', '[Studio]', '[Settings]', '[]', '[Exit]']
+goes on        ['[Open menu | Ctrl + Shift + F10]', '[Stop and save | Ctrl + Shift + F11]', '[Pause recording | Ctrl + Shift + F9]', '[Add a marker]', '[Draw on the screen]', '[Videos]', '[Studio]', '[Settings]', '[]', '[Exit]']
+ffplay 2026-12-27 04-29-03.mp4 31.07 s
+['message: Recording paused | ', 'message: Recording continues | ', 'message: Marker 1 at 0:11 | ', 'message: Marker 2 at 0:22 | ', 'message: Recording saved | 0:33  ·  53 KB', 'copied: 0:00 Start', ' / 0:11 Marker 1', ' / 0:22 Marker 2']
+DISTURBED: my window stood still for the last 11 s
+exit code 0

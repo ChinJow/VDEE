@@ -1,0 +1,9 @@
+$ python t_end.py debug
+ffplay 2026-12-27 04-08-37.mp4: 79 pictures, not covered: []
+ffplay 2026-12-27 04-08-40.mp4: 82 pictures, not covered: []
+ffplay 2026-12-27 04-08-43.mp4: 82 pictures, not covered: []
+while a replay runs: ffplay 2026-12-27 04-08-48.mp4: 77 pictures, not covered: []
+while a replay runs: ffplay 2026-12-27 04-08-51.mp4: 76 pictures, not covered: []
+while a replay runs: ffplay 2026-12-27 04-08-53.mp4: 76 pictures, not covered: []
+while a replay runs: ffplay 2026-12-27 04-08-56.mp4: 76 pictures, not covered: []
+exit code 0

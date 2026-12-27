@@ -1,0 +1,34 @@
+$ python t_page1.py
+idle                                                       microphone False  keyboard False
+recording, microphone off in VDRelay                       microphone False  keyboard True
+   switched on by the shortcut                             microphone True   keyboard True
+   paused                                                  microphone True   keyboard False
+   goes on                                                 microphone True   keyboard True
+   switched off                                            microphone False  keyboard True
+stopped                                                    microphone False  keyboard False
+Studio page open                                           microphone True   keyboard True
+   minimised                                               microphone False  keyboard False
+   back                                                    microphone True   keyboard True
+   a scene without face and keys                           microphone False  keyboard False
+   the scene with them again                               microphone True   keyboard True
+   another page                                            microphone False  keyboard False
+   Studio again                                            microphone True   keyboard True
+closed                                                     microphone False  keyboard False
+n 97978021138
+shown 97978357787
+shown 97978699075
+shown 97979032066
+shown 97979368298
+shown 97979707934
+shown 97980048347
+shown 97980385970
+shown 97980720234
+shown 97981057545
+shown 97981392252
+shown 97981729880
+shown 97982063525
+shown 97982400442
+shown 97982737637
+shown 97983073857
+listening false
+exit code 0

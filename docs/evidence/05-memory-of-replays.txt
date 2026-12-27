@@ -1,0 +1,17 @@
+$ python t_mem2.py release
+replay in memory,  3 s:  own  34.2 MB, with shared  75.5, committed 104.2
+replay in memory, 11 s:  own   6.1 MB, with shared   9.7, committed 108.0
+replay in memory, 25 s:  own  12.6 MB, with shared  16.3, committed 114.4
+   saved 24.802433 s 10899 KB, own  21.1 MB, with shared  34.9, committed 120.5
+   11 s after it was switched off: own   0.3 MB, with shared   0.8, committed  15.1
+replay on the drive,  3 s:  own  33.2 MB, with shared  74.6, committed 103.8
+replay on the drive, 11 s:  own   4.3 MB, with shared   7.7, committed 104.0
+replay on the drive, 25 s:  own   4.7 MB, with shared   8.1, committed 104.2
+   saved 24.862833 s 10796 KB, own   8.7 MB, with shared  22.3, committed 108.9
+   11 s after it was switched off: own   0.2 MB, with shared   0.7, committed  13.1
+replay on the drive with a scene,  3 s:  own  37.9 MB, with shared  83.0, committed 112.2
+replay on the drive with a scene, 11 s:  own   4.5 MB, with shared   8.0, committed 111.7
+replay on the drive with a scene, 25 s:  own   5.0 MB, with shared   8.5, committed 112.0
+   saved 24.867378 s 10771 KB, own   9.2 MB, with shared  22.1, committed 115.8
+   11 s after it was switched off: own   0.3 MB, with shared   0.7, committed  14.2
+exit code 0

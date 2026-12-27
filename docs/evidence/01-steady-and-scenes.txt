@@ -1,0 +1,9 @@
+$ python t_odd.py 3 ../out-lab4/debug/vdlab4.exe
+0 vdlab4.exe     120: 327 pictures; odd steps 0: []
+0 vdlab4.exe     60: 163 pictures; odd steps 0: []
+1 vdlab4.exe     120: 325 pictures; odd steps 0: []
+1 vdlab4.exe     60: 162 pictures; odd steps 0: []
+2 vdlab4.exe     120: 327 pictures; odd steps 0: []
+2 vdlab4.exe     60: 163 pictures; odd steps 0: []
+steps that are not alike in 0 of 6 files PASS
+exit code 0
