@@ -4,6 +4,7 @@ version = "0.1.0"
 edition = "2024"
 rust-version = "1.94"
 description = "VDEE (V-DEE): a light background screen recorder with instant replay for Windows"
+license = "MIT"
 readme = "README.md"
 repository = "https://github.com/ChinJow/VDEE"
 keywords = ["screen-recorder", "instant-replay", "nvenc", "windows", "video"]

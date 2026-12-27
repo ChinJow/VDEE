@@ -6,6 +6,8 @@ What changed for the people who use VDEE. The format follows [Keep a Changelog](
 
 The first version with this name. Before, the program was called VDRelay; if that one is still on your PC, VDEE ends it properly on the first start and takes over its settings and scenes.
 
+VDEE is open source under the [MIT licence](LICENSE).
+
 ### Record
 
 - The whole screen, one program or a part of the screen, up to 4K and 120 pictures a second, H.264 or H.265, wide, square or 9:16

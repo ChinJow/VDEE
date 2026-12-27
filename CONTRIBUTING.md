@@ -28,5 +28,6 @@ The tests do not open a window, press a key or touch your settings. A few of the
 - **Keep `unsafe` in the thin layers** next to Windows and the graphics driver. `mp4.rs`, `ring.rs`, `clip.rs` and `studio.rs` have none, and it should stay that way.
 - **Words on the screen** are plain English a tired person understands: "Keeps what just happened", not "Persist replay buffer".
 - Non-trivial logic comes with a test that fails when the logic breaks. The existing ones are at the end of each file.
+- What you send in is under the [MIT licence](LICENSE), like everything else here.
 
 Small pull requests get read first. For anything big, open an issue before you write it, so nobody works for nothing.

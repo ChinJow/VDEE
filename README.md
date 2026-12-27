@@ -13,6 +13,7 @@ One file of 1.4 MB, written in Rust from the capture to the finished MP4.
 [![Windows 11](https://img.shields.io/badge/Windows-11-0078D4)](#get-it)
 [![One file, 1.4 MB](https://img.shields.io/badge/one_file-1.4_MB-3fb950)](https://github.com/ChinJow/VDEE/releases/latest)
 [![Runtime dependencies: only windows-rs](https://img.shields.io/badge/runtime_dependencies-only_windows--rs-8957e5)](Cargo.toml)
+[![Licence: MIT](https://img.shields.io/badge/licence-MIT-57606a)](LICENSE)
 
 [**Download**](https://github.com/ChinJow/VDEE/releases/latest) ·
 [Numbers](#the-numbers) ·
@@ -232,6 +233,6 @@ The address of your webhook works like a password, so it never appears in a mess
 
 The best thing you can bring is a PC that isn't mine. [CONTRIBUTING.md](CONTRIBUTING.md) says how, [SECURITY.md](SECURITY.md) is for holes that shouldn't be public yet, and [CHANGELOG.md](CHANGELOG.md) for what is new.
 
-**Licence.** None has been chosen yet. Until then you are welcome to read the code; please ask before you reuse it.
+**Licence.** [MIT](LICENSE). Use it, change it, build something new from it; only the notice has to stay. The program also contains Microsoft's `windows-rs` and Rust's standard library, and [here are their notices](docs/THIRD-PARTY.md).
 
 VDEE is an independent project. It has nothing to do with NVIDIA, Microsoft, OBS, Discord or YouTube, whose names belong to them. Bongo cats go back to a drawing by StrayRogue that DitzyFlama gave its bongos. The one in here was drawn for VDEE.
